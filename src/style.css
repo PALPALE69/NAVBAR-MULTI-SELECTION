@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small project overrides */
+html { scroll-behavior: smooth; }
+.nav-shadow { box-shadow: 0 2px 10px rgba(2,6,23,0.08); }
